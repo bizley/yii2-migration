@@ -298,7 +298,7 @@ SQL,
             $mappedColumn->setDefault($column->defaultValue);
             $mappedColumn->setPrimaryKey($column->isPrimaryKey);
             $mappedColumn->setAutoIncrement($column->autoIncrement);
-            $mappedColumn->setUnsigned($column->unsigned);
+            $mappedColumn->setUnsigned((bool)$column->unsigned);
             $mappedColumn->setComment($column->comment ?: null);
 
             $mappedColumns[$column->name] = $mappedColumn;
